@@ -22,6 +22,8 @@ return(
          ))}
         </ul>
         <h1>TASK MANAGER</h1>
+        <h2>uday the hero</h2>
+        <h2>Vishnu the gorrey</h2>
     </div>
 )
 }
